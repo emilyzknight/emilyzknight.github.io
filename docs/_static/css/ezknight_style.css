@@ -1,23 +1,69 @@
+@import url('https://googleapis.com');
+
+:root {
+  --font-family-inter: 'Inter', sans-serif;
+  --font-family-khand: 'Khand', sans-serif;
+  --text-light_green: rgba(189, 239, 208, 1);
+  --text-dark_green: rgba(7, 31, 3, 1);
+  --text-blush: rgba(241, 222, 222, 1);
+  --text-white: rgba(255, 255, 255, 1);
+}
+
+/* CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
-    background-color: #012713;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: rgba(10, 37, 6, 1);
   }
+
+img {
+  max-width: 100%;
+  height: auto;
+}  
+
+nav {
+  background-color: rgba(7, 31, 3, 1);
+  }
+
+nav-item {
+  background-color: rgba(7, 31, 3, 1);
+  color: rgba(189, 239, 208, 1);
+}
   
-  h1 {
-    color: #C1D1C4; 
-  }
+.h1 {
+  color: rgba(189, 239, 208, 1); 
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  text-align: left;
+  font-family: 'Khand', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  text-decoration: none;
+  text-transform: none;
+}
 
-  h2 {
-    color: #C1D1C4; 
-  }
+h2 {
+  color: #C1D1C4; 
+}
 
-  h3 {
-    color: #C1D1C4; 
-  }
+h3 {
+  color: #C1D1C4; 
+}
 
-  p {
-    color: #C1D1C4; 
-  }
+p {
+  color: #C1D1C4; 
+}
 
-  a {
-    color: #AD7A99; 
-  }
+a {
+  color: #AD7A99; 
+}
+
+
