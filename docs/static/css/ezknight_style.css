@@ -89,15 +89,23 @@ main {
   width: 100%;
   max-width: 1500px;
   margin: 0 auto;
-  padding: 9rem 80px 6rem;
+  padding: 2rem 80px 2rem;
 }
 
-.hero { padding-left: 359px; }  /* indents the title block relative to the paragraphs */
+.hero { padding-left: 100px; }  /* indents the title block relative to the paragraphs */
+
+.hero-img {
+  display: block;
+  width: 260px;      /* set the size here instead of 50% */
+  max-width: 100%;
+  height: auto;
+}
 
 .hero h1 {
   font-size: 3.1rem;
   font-weight: 800;
   letter-spacing: 0.02em;
+  margin-top: 2.6rem;
   line-height: 1.1;
 }
 
@@ -116,7 +124,7 @@ main {
   line-height: 1.2;
 }
 
-.about { margin-top: 9rem; }
+.about { margin-top: 2rem; }
 
 .about p {
   font-size: 1.35rem;
