@@ -81,6 +81,8 @@ nav a:hover { color: var(--blush); }
   color: var(--ink);
 }
 
+.contact[aria-current="page"] { background: var(--blush); }
+
 /* ---------- Main ---------- */
 main {
   flex: 1;
@@ -307,4 +309,119 @@ main.cv {
 
 @media (max-width: 640px) {
   header { position: static; }
+}
+
+/* Contact page — loads after style.css */
+
+main.contact-page {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 1.2fr);   /* form, then info */
+  gap: 5rem;
+  align-items: start;
+  max-width: none;
+  margin: 0;
+  padding: 5rem 80px 6rem;
+}
+
+.contact-page h1,
+.contact-page h2 {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 3.6rem;
+  line-height: 1;
+  margin-bottom: 2.5rem;
+}
+
+/* ---------- Form ---------- */
+.field { margin-bottom: 1.6rem; }
+
+.field label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.req { color: var(--blush); }
+
+.field input,
+.field textarea {
+  display: block;
+  width: 100%;
+  padding: 1rem 1.1rem;
+  font: inherit;
+  font-size: 1.1rem;
+  letter-spacing: 0.03em;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(189, 242, 210, 0.35);
+  border-radius: 6px;
+}
+
+.field textarea {
+  min-height: 12rem;
+  resize: vertical;
+}
+
+.field input:focus-visible,
+.field textarea:focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 2px;
+}
+
+.send {
+  margin-top: 0.6rem;
+  padding: 0.9rem 2.6rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--mint);
+  color: var(--ink);
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1.7rem;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.send:hover {background: var(--ink);
+             color: var(--mint);
+             outline: 4px solid var(--mint);
+            }
+
+.send:focus-visible {
+  outline: 2px solid var(--blush);
+  outline-offset: 3px;
+}
+
+/* ---------- Contact info ---------- */
+.icon-row {
+  display: flex;
+  gap: 1.75rem;   /* was 1rem */
+}
+
+.icon-tile {
+  display: inline-grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 10px;
+  background: var(--bar);
+  border: 2px solid var(--mint);
+}
+
+.icon-tile svg { fill: var(--mint); }
+
+.icon-tile:hover { background: var(--mint); }
+.icon-tile:hover svg { fill: var(--ink); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  main.contact-page {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+    padding: 3rem 24px 4rem;
+  }
+  .contact-page h1,
+  .contact-page h2 { font-size: 2.8rem; margin-bottom: 1.8rem; }
 }
