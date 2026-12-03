@@ -245,14 +245,14 @@ main.cv {
 .entry { margin-bottom:0.5rem; }
 
 .entry h3 {
-  font-size: 1rem;
+  font-size: 1.5rem;
   font-weight: 400;
   letter-spacing: 0.04em;
   line-height: 1.2;
 }
 
 .dates {
-  font-size: 1rem;
+  font-size: 1.15rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   line-height: 1.2;
@@ -264,7 +264,7 @@ main.cv {
 }
 
 .entry li {
-  font-size: 1rem;
+  font-size: 1.15rem;
   letter-spacing: 0.04em;
   line-height: 1.4;
 }
