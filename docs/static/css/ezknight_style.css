@@ -185,7 +185,7 @@ main.cv {
   grid-template-columns: 400px 1fr;   /* directory column, then content */
   max-width: none;
   margin: 0;
-  padding: 0 60px 40vh 44px;          /* bottom space lets the last section reach the reading line */
+  padding: 0 60px 0 44px;          /* bottom space lets the last section reach the reading line */
 }
 
 /* ---------- Directory ---------- */
