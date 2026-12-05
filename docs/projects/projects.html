@@ -23,8 +23,48 @@
   <a class="contact" href="../contact.html">Contact</a>
 </header>
 
-<main>
- PROJECTS
+<main class="projects-page">
+
+  <div class="projects-top">
+    <h1>Projects</h1>
+    <div class="filters">
+      <div class="filter">
+        <label for="tag-filter">Tag</label>
+        <select id="tag-filter">
+          <option value="">All tags</option>
+        </select>
+      </div>
+      <div class="filter">
+        <label for="year-filter">Year</label>
+        <select id="year-filter">
+          <option value="">All years</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-grid">
+
+    <!-- ===== PROJECT CARD (copy this block to add a project) =====
+         href       : the project's own page
+         data-tags  : comma-separated tags (new tags appear in the dropdown automatically)
+         img src    : the card image
+         alt        : short description of the image
+         title span : text shown on hover -->
+    <p id="no-results" class="no-results" hidden>No projects match that tag.</p>
+    <a class="project" href="./agu_2026.html" data-tags="Research, AGU", data-year="2026">
+        <img src="../static/img/projects/agu_2026.png" alt="AGU2026" loading="lazy">
+        <span class="project-title">AGU 2026</span>
+    </a>
+    <!-- <a class="project" href="./agu_2026.html" data-tags="Research, AGU">
+        <img src="../static/img/projects/my-project.jpg" alt="AGU2026" loading="lazy">
+        <span class="project-title">AGU 2026</span>
+    </a>
+    <a class="project" href="./agu_2026.html" data-tags="Research, AGU">
+        <img src="../static/img/projects/my-project.jpg" alt="AGU2026" loading="lazy">
+        <span class="project-title">AGU 2026</span>
+    </a> -->
+  </div>
 </main>
 
 <footer>
@@ -37,6 +77,51 @@
   </div>
   <span class="right">University of Calgary</span>
 </footer>
+
+<script>
+  const cards     = [...document.querySelectorAll('.project')];
+  const tagSelect  = document.getElementById('tag-filter');
+  const yearSelect = document.getElementById('year-filter');
+  const empty      = document.getElementById('no-results');
+
+  const tagsOf = card => card.dataset.tags.split(',').map(t => t.trim()).filter(Boolean);
+
+  function fillOptions(select, values) {
+    values.forEach(value => {
+      const option = document.createElement('option');
+      option.value = value;
+      option.textContent = value;
+      select.appendChild(option);
+    });
+  }
+
+  // Build both dropdowns from the cards
+  const allTags  = new Set();
+  const allYears = new Set();
+  cards.forEach(card => {
+    tagsOf(card).forEach(t => allTags.add(t));
+    if (card.dataset.year) allYears.add(card.dataset.year);
+  });
+  fillOptions(tagSelect,  [...allTags].sort((a, b) => a.localeCompare(b)));
+  fillOptions(yearSelect, [...allYears].sort((a, b) => b - a));   // newest first
+
+  // A card shows only if it matches every filter that is set
+  function applyFilters() {
+    const tag  = tagSelect.value;
+    const year = yearSelect.value;
+    let visible = 0;
+    cards.forEach(card => {
+      const show = (!tag  || tagsOf(card).includes(tag)) &&
+                   (!year || card.dataset.year === year);
+      card.hidden = !show;
+      if (show) visible++;
+    });
+    empty.hidden = visible > 0;
+  }
+
+  tagSelect.addEventListener('change', applyFilters);
+  yearSelect.addEventListener('change', applyFilters);
+</script>
 
 </body>
 </html>
