@@ -576,3 +576,17 @@ main.projects-page {
   main.projects-page { padding: 3rem 24px 4rem; }
   .projects-top h1 { font-size: 2.8rem; }
 }
+
+.project-head {
+  grid-column: 1 / -1;   /* span every column */
+  padding-top: 3rem;
+}
+
+.project-head h1 {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 3.6rem;
+  line-height: 1;
+}
+
+.project-detail .cv-content { padding-top: 2rem; }
