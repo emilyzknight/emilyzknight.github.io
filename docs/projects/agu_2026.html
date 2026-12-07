@@ -28,6 +28,7 @@
     <div class="project-head">
       <h1>AGU 2026 - Broadband Auroral Imaging via Multiple Camera Acquisition Supplemental Material</h1>
     </div>
+
     
   <!-- Directory -->
   <aside class="toc">
@@ -36,9 +37,9 @@
         <li><a href="#existing-systems">Existing Systems</a></li>
         <li><a href="#dual-cam-overview">Dual Camera Overview</a></li>
         <li><a href="#alignment-results">Alignment Results</a></li>
-        <!-- <li><a href="#radiometric-results">Radiometric Results</a></li> -->
-        <!-- <li><a href="#conclusions">Conclusions & Future Work</a></li> -->
+        <li><a href="#radiometric-results">Radiometric Results</a></li>
         <li><a href="#references">References</a></li>
+        <li><a href="#poster">Poster</a></li>
       </ul>
     </nav>
   </aside>
@@ -47,76 +48,192 @@
   <div class="cv-content">
     <section id="existing-systems">
       <h2>Existing Systems</h2>
-      <!-- <article class="entry">
-        <h3><strong>University of Calgary, Calgary, AB</strong> — <i>MSc. Geomatics Engineering</i></h3>
-        <p class="dates">Sep 2024 - Present</p>
-        <ul>
-          <li>Specialization in Digital Imaging Systems</li>
-          <li>Thesis Topic: Broadband Auroral Imaging via Multiple Camera Acquisition</li>
-          <li>Supervisors: Susan Skone, Emma Spanswick</li>
-        </ul>
+      <article class="entry">
+        <h3><strong>SMILE-ASI &amp; TREx RGB Comparison</strong></h3>
+        <figure class="fig fig-grid" style="max-width: 800px;">
+          <div class="subfig-grid">
+            <figure class="subfig" max-width=600px>
+              <img src="../static/img/projects/agu_2026/smile_trex_comp/rgb_camera.png" alt="TREx RGB camera" loading="lazy">
+              <figcaption>(a)</figcaption>
+            </figure>
+
+            <figure class="subfig">
+              <img src="../static/img/projects/agu_2026/smile_trex_comp/rgb_sample_img.jpeg" alt="Sample TREx RGB image" loading="lazy">
+              <figcaption>(b)</figcaption>
+            </figure>
+
+            <figure class="subfig">
+              <img src="../static/img/projects/agu_2026/smile_trex_comp/smile_camera.png" alt="SMILE-ASI camera" loading="lazy">
+              <figcaption>(c)</figcaption>
+            </figure>
+
+            <figure class="subfig">
+              <img src="../static/img/projects/agu_2026/smile_trex_comp/smile_sample_img.png" alt="Sample SMILE-ASI image" loading="lazy">
+              <figcaption>(d)</figcaption>
+            </figure>
+          </div>
+          <figcaption class="fig-caption">
+            Figure 1: Comparison of TREx RGB and SMILE-ASI Systems. (a) TREx RGB Camera (b) TREx RGB Image (c) SMILE-ASI Camera (d) SMILE-ASI Image. Note: Images were obtained at 6:00:00 UTC on May 29, 2025 in Gillam, MB, Canada <a href="#ref-4">[4]</a><a href="#ref-5">[5]</a>.
+          </figcaption>
+        </figure>   
       </article>
       <article class="entry">
-        <h3><strong>University of Calgary, Calgary, AB</strong> — <i>BSc. Electrical Engineering</i></h3>
-        <p class="dates">Sep 2019 - Apr 2024</p>
-      </article> -->
+        <h3><strong>SMILE-ASI Quantum Efficiency</strong></h3>
+        <figure class="figure">
+          <img src="../static/img/projects/agu_2026/smile_qe.png" alt="SMILE Quantum Efficiency Curve" loading="lazy">
+          <figcaption>Figure 1: Colour Quantum Efficiency Curve of the Sony ICX694 Sensor. Adapted from <a href="#ref-8">[8]</a></figcaption>
+        </figure>
+      </article>
     </section>
-    <!-- <p> You can learn more about my teaching philosophy here.</p> -->
 
+    
     <section id="dual-cam-overview">
       <h2>Dual Camera Overview</h2>
-      <!-- <article class="entry">
-        <h3><strong>Zeus Electric Motorsport</strong></h3>
-        <p class="dates">Sept 2019 – Feb 2025</p>
-        <ul>
-          <li>Working to manufacture and retrofit electric motorcycles for racing, cruising, and exhibition.</li>
-          <li> President (Feb 2023 – Feb 2025), Electrical Vice President (Feb 2022 – Feb 2023), and Mechanical Vice President (Sept 2021 – Feb 2022) responsible for overseeing and managing design and fabrication, direct public relation initiatives with a focus on equity, diversity, and inclusion.</li>
-          <li> Electrical design and research for the fabrication of PCBs, Battery Management System, Dynamometer, and overall schematic using Altium Circuit Designer.</li>
-          <li> Mechanical design and research for the fabrication of Battery Pack, Dynamometer, and Battery Enclosure using Solidworks CAD.</li>
-        </ul>
-      </article>
+
       <article class="entry">
-        <h3><strong>Electrical, Computer, and Software Engineering Students’ Society (ZOO)</strong></h3>
-        <p class="dates">Sept 2020 – Mar 2022</p>
-        <ul>
-          <li>VP Events (Mar 2021 – Mar 2022) and Events Commissioner (Sep 2020 - Mar 2021) responsible for organizing and coordinating 10+ academic and social events throughout each academic year.</li>
-        </ul>
+        <h3><strong>SMILE-ASI Camera Parameters</strong></h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Table 1: Specifications of the Lumenera LT665RC Camera. Adapted from <a href="#ref-8">[8]</a></caption>
+            <thead>
+              <tr>
+                <th scope="col">Parameter</th>
+                <th scope="col">Value</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Resolution</th>
+                <td>2752px × 2192px</td>
+              </tr>
+              <tr>
+                <th scope="row">Sensitivity</th>
+                <td>4.3DN/(nJ/(cm^2 ))</td>
+              </tr>
+              <tr>
+                <th scope="row">Read Noise</th>
+                <td>6e^-</td>
+              </tr>
+              <tr>
+                <th scope="row">Dark Current Noise</th>
+                <td> &lt;1e^- at 21C</td>
+              </tr>
+              <tr>
+                <th scope="row">Quantum Efficiency</th>
+                <td> &lt;66%</td>
+              </tr>
+              <tr>
+                <th scope="row">Pixel Size</th>
+                <td> 4.54um × 4.54um</td>
+              </tr>
+              <tr>
+                <th scope="row">Full Well Capacity</th>
+                <td> 16500 e^-</td>
+              </tr>
+              <tr>
+                <th scope="row">Dynamic Range</th>
+                <td> 	68.8 dB</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </article>
+
       <article class="entry">
-        <h3><strong>Schulich Ignite</strong></h3>
-        <p class="dates">July 2020 – Feb 2021</p>
-        <ul>
-          <li>Junior President (Sep 2020 – Feb 2021), Lecture Lead (Aug 2020 – Feb 2021), and Academic Mentor (Jul 2020 – Feb 2021) responsible for teaching groups of 100+ high school students the fundamentals of coding in Python and Java.</li>
-        </ul>
-      </article> -->
+        <h3><strong>SMILE-ASI Lens Parameters</strong></h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Table 2: Specifications of the Fujifilm FE185CO86HA-1 Lens. Adapted from  <a href="#ref-4">[14]</a></caption>
+            <thead>
+              <tr>
+                <th scope="col">Parameter</th>
+                <th scope="col">Value</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Focal Length</th>
+                <td>2.7mm</td>
+              </tr>
+              <tr>
+                <th scope="row">Field of View</th>
+                <td>185deg × 185deg (± 8.6mm )</td>
+              </tr>
+              <tr>
+                <th scope="row">Aperture</th>
+                <td>f/1.8</td>
+              </tr>
+              <tr>
+                <th scope="row">Working Distance</th>
+                <td>Infinity to 200mm</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="entry">
+        <h3><strong>Dual Camera Software Architecture</strong></h3>
+        <!-- Bench characterisation: timing/synchronisation, noise, PSF, and lamp-power response at 2200 ms and 300 ms. This is the evidence behind the "completed tasks" comment, so you can answer it without poster space. -->
+      </article>
+
+      <article class="entry">
+        <h3><strong>Bench Characterisation</strong></h3>
+        <!-- Bench characterisation: timing/synchronisation, noise, PSF, and lamp-power response at 2200 ms and 300 ms. This is the evidence behind the "completed tasks" comment, so you can answer it without poster space. -->
+      </article>      
     </section>
-    <!-- <p> You can learn more about my teaching philosophy here.</p> -->
 
     <section id="alignment-results">
       <h2>Alignment Results</h2>
-      <!-- <article class="entry">
-        <h3><strong>Fundamentals of Electrical Circuits and Machines </strong> - <i>University of Calgary</i></h3>
-        <p class="dates">F2024, F2025, F2026</p>
-        <ul>
-          <li>Graduate Teaching Assistant involved with assisting students with circuit fundamentals during laboratory sessions; responsible for grading</li>
-        </ul>
-      </article>
       <article class="entry">
-        <h3><strong>Engineering Professional Development</strong> - <i>University of Calgary</i></h3>
-        <p class="dates">F2024, W2025, F2025, W2026, F2026</p>
-        <ul>
-          <li>Graduate Teaching Assistant involved with delivering seminar lectures on engineering professional development topics (ie. mental wellbeing, leadership, and research skills); responsible for grading</li>
-        </ul>
+        <h3><strong>Residual Definition</strong></h3>
+      <!-- The residual definition (mean or RMS) here. -->
+
       </article>
+
       <article class="entry">
-        <h3><strong>Introduction to Engineering Design</strong> - <i>University of Calgary</i></h3>
-        <p class="dates">W2025</p>
-        <ul>
-          <li>Graduate Teaching Assistant involved with lab delivery and grading</li>
-        </ul>
-      </article> -->
+        <h3><strong>Registration Method Comparison</strong></h3>
+      <!-- Why similarity: the comparison of the five transformation models with normalised residuals against the noise floor. This is your main alignment justification and doesn't fit on the poster. -->
+
+      </article>
+      
+      <article class="entry">
+        <h3><strong>Frame-Difference Noise Measurements</strong></h3>
+      <!-- an example frame-difference noise measurement -->
+
+      </article>
+
+       <article class="entry">
+        <h3><strong>Key Frames</strong></h3>
+      <!-- Extra frames: the 05:20, 09:00, and 11:33 frames from the keogram, and the other channels if useful. -->
+      </article>
+
     </section>
-    <!-- <p> You can learn more about my teaching philosophy here.</p> -->
+
+
+    <section id="radiometric-results">
+      <h2>Radiometric Results</h2>
+      <article class="entry">
+        <h3><strong>Rayleighs Conversion</strong></h3>
+      <!-- the counts-to-Rayleigh fit against the TREx 630.0 nm intensity, -->
+      </article>
+
+      <article class="entry">
+        <h3><strong>REGO Exposure Scaling</strong></h3>
+       <!-- the REGO √exposure scaling -->
+      </article>
+
+      <article class="entry">
+        <h3><strong>Comparison Conditions</strong></h3>
+        <!-- Comparison conditions: both nights' details (site, date, Kp/AL or moon phase if you have them). This is also where the "comparable activity" basis goes, if you can show it. -->
+      </article>
+
+      <article class="entry">
+        <h3><strong>Data Scaling</strong></h3>
+        <!-- Scaling beyond two cameras: a small table of expected 1/√N noise reduction (N=2: 29%, N=3: 42%, N=4: 50%), labelled as expected rather than measured, plus the practical limits (alignment, synchronisation, cost). -->
+      </article>
+    </section>
+
 
     <section id="references">
       <h2>References</h2>
@@ -137,6 +254,14 @@
         <li id="ref-14">“FE185 Series | Fujifilm [United States].” [Online]. Available: <a href="https://www.fujifilm.com/us/en/business/optical-devices/mvlens/fe185-series">https://www.fujifilm.com/us/en/business/optical-devices/mvlens/fe185-series</a></li>
       </ol>
     </section>
+
+    <section id="poster">
+      <h2>Poster</h2>
+      <object class="pdf-embed" data="../static/pdf/agu_2026_poster.pdf#view=FitH" type="application/pdf">
+        <p>Your browser can't display this PDF. <a href="../static/pdf/agu_2026_poster.pdf">Download it instead</a>.</p>
+      </object>
+    </section>
+
   </div>
 </main>
 
@@ -152,19 +277,58 @@
 </footer>
 
 <script>
-  // Lengthen the directory line for the section currently being read
-  const links = [...document.querySelectorAll('.toc a')];
-  const sections = links.map(a => document.querySelector(a.hash));
+  const isProject = true;
+  const links = [...document.querySelectorAll('.toc > nav > ul > li > a')];
+
+  // Build a sub-list under each section that has more than one entry
+  const items = links.map(link => {
+    const section = document.querySelector(link.hash);
+    const li = link.parentElement;
+    const entries = [...section.querySelectorAll('.entry')];
+    const subs = [];
+
+    if (isProject && entries.length > 1) {
+      const wrap = document.createElement('div');
+      wrap.className = 'sub';
+      const ul = document.createElement('ul');
+
+      entries.forEach((entry, i) => {
+        if (!entry.id) entry.id = section.id + '-entry-' + (i + 1);
+        const a = document.createElement('a');
+        a.href = '#' + entry.id;
+        a.textContent = entry.dataset.toc || entry.querySelector('h3').textContent;
+        const item = document.createElement('li');
+        item.appendChild(a);
+        ul.appendChild(item);
+        subs.push({ entry, a });
+      });
+
+      wrap.appendChild(ul);
+      li.appendChild(wrap);
+    }
+    return { section, link, li, subs };
+  });
 
   function update() {
     const readLine = window.innerHeight * 0.35;
-    let current = sections[0];
-    sections.forEach(s => { if (s.getBoundingClientRect().top <= readLine) current = s; });
+    let current = items[0];
+    items.forEach(it => { if (it.section.getBoundingClientRect().top <= readLine) current = it; });
     const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
-    if (atBottom) current = sections[sections.length - 1];
-    links.forEach(a => {
-      if (a.hash === '#' + current.id) a.setAttribute('aria-current', 'true');
-      else a.removeAttribute('aria-current');
+    if (atBottom) current = items[items.length - 1];
+
+    items.forEach(it => {
+      const on = it === current;
+      if (on) it.link.setAttribute('aria-current', 'true');
+      else it.link.removeAttribute('aria-current');
+      it.li.classList.toggle('open', on);
+
+      // highlight the entry currently being read inside the open section
+      let activeSub = it.subs[0];
+      it.subs.forEach(s => { if (s.entry.getBoundingClientRect().top <= readLine) activeSub = s; });
+      it.subs.forEach(s => {
+        if (on && s === activeSub) s.a.setAttribute('aria-current', 'true');
+        else s.a.removeAttribute('aria-current');
+      });
     });
   }
 
