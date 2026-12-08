@@ -9,6 +9,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&family=Khand:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../static/css/main.min.css">
 <link rel="stylesheet" href="../static/css/ezknight_style.css">
+
+<script>
+  window.MathJax = {
+    tex: { tags: 'ams' }   // numbers \begin{equation} blocks and enables \label / \eqref
+  };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+
 </head>
 
 <body>
@@ -182,38 +190,104 @@
 
       <article class="entry">
         <h3><strong>Bench Characterisation - PSF</strong></h3>
-        <!-- Bench characterisation: timing/synchronisation, noise, PSF, and lamp-power response at 2200 ms and 300 ms. This is the evidence behind the "completed tasks" comment, so you can answer it without poster space. -->
+        <figure class="fig fig-grid" style="max-width: 800px;">
+          <div class="subfig-grid equal">
+            <figure class="subfig"  style="max-width: 400px;">
+              <img src="../static/img/projects/agu_2026/psf_fig/psf_img_l.png" alt="SMILE-30 PSF Image" loading="lazy">
+              <figcaption>(a)</figcaption>
+            </figure>
+
+            <figure class="subfig" style="max-width: 400px;">
+              <img src="../static/img/projects/agu_2026/psf_fig/psf_img_r.png" alt="SMILE-29 PSF Image" loading="lazy">
+              <figcaption>(b)</figcaption>
+            </figure>
+
+            <figure class="subfig" max-width=600px>
+              <img src="../static/img/projects/agu_2026/psf_fig/psf_v_l.png" alt="SMILE-30 Vertical PSF" loading="lazy">
+              <figcaption>(c)</figcaption>
+            </figure>
+
+            <figure class="subfig">
+              <img src="../static/img/projects/agu_2026/psf_fig/psf_v_r.png" alt="SMILE-29 Vertical PSF" loading="lazy">
+              <figcaption>(d)</figcaption>
+            </figure>
+
+            <figure class="subfig" max-width=600px>
+              <img src="../static/img/projects/agu_2026/psf_fig/psf_h_l.png" alt="SMILE-30 Horizontal PSF" loading="lazy">
+              <figcaption>(e)</figcaption>
+            </figure>
+
+            <figure class="subfig">
+              <img src="../static/img/projects/agu_2026/psf_fig/psf_h_r.png" alt="SMILE-29 Horizontal PSF" loading="lazy">
+              <figcaption>(f)</figcaption>
+            </figure>
+          </div>
+          <figcaption class="fig-caption">
+            Chromatic and Monochromatic Point Spread Function of SMILE-ASI where the star Alioth acts as the point source. 
+            (a) 20px X 20px Colour Image of the the star Alioth as captured by SMILE-30, vertical and horizontal slices utilised for point spread functions are denoted in pink 
+            (b) 20px X 20px Colour Image of the the star Alioth as captured by SMILE-29, vertical and horizontal slices utilised for point spread functions are denoted in pink 
+            (c) Pixel values and Gaussian fit for the vertical slice of image (a) 
+            (d) Pixel values and Gaussian fit for the vertical slice of image (b) 
+            (e) Pixel values and Gaussian fit for the horizontal slice of image (a) 
+            (f) Pixel values and Gaussian fit for the horizontal slice of image (a) 
+            Note: Images were obtained at 09:00:00 UTC on March 15, 2026, in Lucky Lake, SK, Canada <a href="#ref-5">[5]</a>
+          </figcaption>
+        </figure>   
       </article>      
 
       <article class="entry">
         <h3><strong>Bench Characterisation - Noise</strong></h3>
-        <!-- Bench characterisation: timing/synchronisation, noise, PSF, and lamp-power response at 2200 ms and 300 ms. This is the evidence behind the "completed tasks" comment, so you can answer it without poster space. -->
+        <figure class="fig fig-grid" style="max-width: 800px;">
+          <div class="subfig-grid equal">
+            <figure class="subfig" max-width=600px>
+              <img src="../static/img/projects/agu_2026/noise_fig/smile-30_df.png" alt="SMILE-30 Dark Frame" loading="lazy">
+              <figcaption>(a)</figcaption>
+            </figure>
+
+            <figure class="subfig">
+              <img src="../static/img/projects/agu_2026/noise_fig/smile-29_df.png" alt="SMILE-29 Dark Frame" loading="lazy">
+              <figcaption>(b)</figcaption>
+            </figure>
+
+            <figure class="subfig" max-width=600px>
+              <img src="../static/img/projects/agu_2026/noise_fig/smile-30_df_pdf.png" alt="SMILE-30 Dark Frame PDF" loading="lazy">
+              <figcaption>(c)</figcaption>
+            </figure>
+
+            <figure class="subfig">
+              <img src="../static/img/projects/agu_2026/noise_fig/smile-29_df_pdf.png" alt="SMILE-29 Dark Frame PDF" loading="lazy">
+              <figcaption>(d)</figcaption>
+            </figure>
+          </div>
+          <figcaption class="fig-caption">
+            SMILE-XX Dark frame images and intensities 
+            (a) SMILE-29 2650ms Dark frame exposure (image taken with lens cap in place) with linear scaling applied 
+            (b) SMILE-30 2650ms Dark frame exposure (image taken with lens cap in place) with linear scaling applied 
+            (c) Probability density graph of pixel intensities for the SMILE-29 dark frame displayed in (a)
+            (d) Probability density graph of pixel intensities for the SMILE-30 dark frame displayed in (b)
+            Note: Images were obtained at 09:00:00 UTC on March 15, 2026, in Lucky Lake, SK, Canada <a href="#ref-5">[5]</a>
+          </figcaption>
+        </figure>   
       </article>   
     </section>
+
 
     <section id="alignment-results">
       <h2>Alignment Results</h2>
       <article class="entry">
         <h3><strong>Residual Definition</strong></h3>
-      <!-- The residual definition (mean or RMS) here. -->
 
-      </article>
+        <p>The normalised residual is given in \eqref{eq:norm_residual}.</p>
 
-      <article class="entry">
-        <h3><strong>Registration Method Comparison</strong></h3>
-      <!-- Why similarity: the comparison of the five transformation models with normalised residuals against the noise floor. This is your main alignment justification and doesn't fit on the poster. -->
+        <div class="equation">
+          \begin{equation}
+            v=\frac{1}{N_xN_yN_c}\sum_{x=0}^{N_{x}}\sum_{y=0}^{N_{y}}\sum_{c=0}^{N_{c}}(p_{xyc-L} - p_{xyc-R})
+            \label{eq:norm_residual}
+          \end{equation}
+        </div>
 
-      </article>
-      
-      <article class="entry">
-        <h3><strong>Frame-Difference Noise Measurements</strong></h3>
-      <!-- an example frame-difference noise measurement -->
+        <p>where \(N_x\), \(N_y\) and \(N_c\) are the image width, height and number of colour channels, and \(p_{xyc-L}\) and \(p_{xyc-R}\) are the pixel values for the given position</p>
 
-      </article>
-
-       <article class="entry">
-        <h3><strong>Key Frames</strong></h3>
-      <!-- Extra frames: the 05:20, 09:00, and 11:33 frames from the keogram, and the other channels if useful. -->
       </article>
 
     </section>
@@ -223,22 +297,45 @@
       <h2>Radiometric Results</h2>
       <article class="entry">
         <h3><strong>Rayleighs Conversion</strong></h3>
-      <!-- the counts-to-Rayleigh fit against the TREx 630.0 nm intensity, -->
+      For both the single-camera and the dual-camera product, the average of the two cameras, the red-channel signal was taken from a 1x1 pixel patch at zenith. Camera noise was measured from the differences between consecutive frames, which removes slowly varying auroral background features and leaves the instrument noise. A linear fit of camera counts against the calibrated spectrograph’s 630.0nm intensity converted this noise to physical units, Rayleighs (R), and the detection threshold was defined as three times that noise.
       </article>
 
       <article class="entry">
         <h3><strong>REGO Exposure Scaling</strong></h3>
-       <!-- the REGO √exposure scaling -->
+        The REGO threshold was determined in the same manner using REGO’s own calibrated data obtained at Gillam, MB on February 22, 2026. The REGO threshold was then scaled from its 2.0s exposure to 2.65s, to match the SMILE-ASI assuming the noise scales with the square root of exposure time.
       </article>
 
       <article class="entry">
         <h3><strong>Comparison Conditions</strong></h3>
-        <!-- Comparison conditions: both nights' details (site, date, Kp/AL or moon phase if you have them). This is also where the "comparable activity" basis goes, if you can show it. -->
-      </article>
-
-      <article class="entry">
-        <h3><strong>Data Scaling</strong></h3>
-        <!-- Scaling beyond two cameras: a small table of expected 1/√N noise reduction (N=2: 29%, N=3: 42%, N=4: 50%), labelled as expected rather than measured, plus the practical limits (alignment, synchronisation, cost). -->
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Table 3: Imaging Conditions on Compared Nights</caption>
+            <thead>
+              <tr>
+                <th scope="col">Parameter</th>
+                <th scope="col">February 22, 2026 in Gillam, MB</th>
+                <th scope="col">March 14, 2026 in Lucky Lake, SK</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Mean kP <a href="#ref-15">[15]</a></th>
+                <td>4.33</td>
+                <td>4.50</td>
+              </tr>
+              <tr>
+                <th scope="row">Daily Ap <a href="#ref-15">[15]</a></th>
+                <td>34</td>
+                <td>42</td>
+              </tr>
+              <tr>
+                <th scope="row">Moon Phase <a href="#ref-16">[16]</a></th>
+                <td>Waxing Crescent, ~23% Illumination</td>
+                <td>Waning Crescent, ~26% Illumination </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </article>
     </section>
 
@@ -260,6 +357,8 @@
         <li id="ref-12">D. J. Mills, G. Verdouw, and S. D. Frusher, “Remote multi-camera system for in situ Observations of behaviour and predator/prey interactions of marine benthic macrofauna,” New Zealand Journal of Marine and Freshwater Research, vol. 39, no. 2, pp. 347–352, 2005. [Online]. Available: <a href="https://doi.org/10.1080/00288330.2005.9517315">https://doi.org/10.1080/00288330.2005.9517315</a></li>
         <li id="ref-13">S. Vítek and P. Páta, “Realization of high dynamic range imaging in the gloria network and its effect on astronomical measurement,” Advances in Astronomy, vol. 2016, no. 1, p. 8645650, 2016. [Online]. Available: <a href="https://onlinelibrary.wiley.com/doi/abs/10.1155/2016/8645650">https://onlinelibrary.wiley.com/doi/abs/10.1155/2016/8645650</a></li>
         <li id="ref-14">“FE185 Series | Fujifilm [United States].” [Online]. Available: <a href="https://www.fujifilm.com/us/en/business/optical-devices/mvlens/fe185-series">https://www.fujifilm.com/us/en/business/optical-devices/mvlens/fe185-series</a></li>
+        <li id="ref-15">J. Matzka, O. Bronkalla, K. Tornow, K. Elger, and C. Stolle, "Geomagnetic Kp index," ver. 1.0, GFZ Data Services, 2021, doi: 10.5880/Kp.0001.</li>
+        <li id="ref-16">Catalina Sky Survey, Lunar and Planetary Laboratory, Univ. of Arizona, Tucson, AZ, USA, "Moon phases calendar" [Online]. Available: <a href="https://catalina.lpl.arizona.edu/moon-phases/">https://catalina.lpl.arizona.edu/moon-phases/</a></li>
       </ol>
     </section>
 
